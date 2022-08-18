@@ -1,3 +1,3 @@
 # Confirmed working commits
 
-* [99ddabd](https://github.com/LeoMeinel/mdadm-encrypted-btrfs/commit/99ddabd5a757f4d9ac72838253ff2f8c615b875a)
+* [0ddc5ab](https://github.com/LeoMeinel/mdadm-encrypted-btrfs/commit/0ddc5ab439173a6c8a341a598393c004ff1aba0e)
